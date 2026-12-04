@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>GM Business | Professional Business Solutions</title>
+    <meta name="description"
+content="Welcome to GM Business. Discover professional business solutions, quality services and trusted support.">
+
+<meta name="keywords"
+content="GM Business, business solutions, professional services">
+
+<meta name="author"
+content="GM Business">
+
+<meta name="robots"
+content="index, follow">
+
+<meta name="theme-color"
+content="#071e3d">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}hero h1 {
+    animation: slideDown 1.2s ease;
+}
+
+.hero p {
+    animation: slideUp 1.5s ease;
+}
+
+button {
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #00aaff;
+    color: white;
+    transform: scale(1.08);
+}
+
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}<style/>
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f7fc;
+}
+
+header {
+    background: #071e3d;
+    color: white;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h2 {
+    font-size: 26px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+.hero {
+    min-height: 450px;
+    background: linear-gradient(120deg, #071e3d, #0879ce);
+    color: white;
+    text-align: center;
+    padding: 120px 20px;
+}
+
+.hero h1 {
+    font-size: 45px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+button {
+    background: #ffffff;
+    color: #071e3d;
+    padding: 14px 30px;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+section {
+    padding: 65px 10%;
+    text-align: center;
+}
+
+section h2 {
+    color: #071e3d;
+    margin-bottom: 20px;
+}
+
+.services {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.service {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    width: 250px;
+    box-shadow: 0 4px 12px #0001;
+}
+
+footer {
+    <footer style="
+background:#071e3d;
+color:white;
+padding:40px 20px;
+text-align:center;">
+
+    <h2>GM Business</h2>
+
+    <p>Building a Better Future Through Business.</p>
+
+    <p style="margin-top:20px;">
+        Home | About | Services | Contact
+    </p>
+
+    <p style="margin-top:20px;">
+        © 2026 GM Business
+    </p>
+
+    <p>All Rights Reserved.</p>
+
+</footer>
+
+@media(max-width:600px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 8px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+}
+@media (max-width: 600px) {
+    header {
+    <h2>GM Business</h2>
+    <div class="logo">
+    <span>GM</span>
+    <div>
+        <h2>GM BUSINESS</h2>
+        <p>BUILDING THE FUTURE</p>
+    </div>
+</div>
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+        margin-top: 15px;
+    }
+
+    nav a {
+        margin: 0;
+        font-size: 14px;
+    }
+
+    .hero {
+        padding: 80px 15px;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    section {
+        padding: 40px 15px;
+    }
+
+    .service {
+        width: 100%;
+    }
+}
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo span {
+    background: white;
+    color: #071e3d;
+    font-size: 28px;
+    font-weight: bold;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+.logo h2 {
+    font-size: 22px;
+    letter-spacing: 2px;
+}
+
+.logo p {
+    font-size: 10px;
+    letter-spacing: 2px;
+    margin-top: 4px;
+    color: #a8d5ff;
+}#loader {
+    position: fixed;
+    inset: 0;
+    background: #071e3d;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+    animation: hideLoader 2s forwards;
+}
+
+#loader h1 {
+    font-size: 70px;
+    animation: pulse 1s infinite alternate;
+}
+
+#loader p {
+    letter-spacing: 5px;
+}
+
+@keyframes pulse {
+    from { transform: scale(1); }
+    to { transform: scale(1.2); }
+}
+
+@keyframes hideLoader {
+    0%, 75% { opacity: 1; }
+    100% {
+        opacity: 0;
+        visibility: hidden;
+    }
+}
+.service {
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.service:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px #0002;
+}
+</style>
+</head>
+
+<section id="products">
+    <h2>Our Products</h2>
+    <p>Explore our latest products and solutions.</p>
+
+    <div class="services">
+
+        <div class="service">
+            <h3>Product 01</h3>
+            <p>Premium Quality Products</p>
+            <button>Learn More</button>
+        </div>
+
+        <div class="service">
+            <h3>Product 02</h3>
+            <p>Modern Business Solutions</p>
+            <button>Learn More</button>
+        </div>
+
+        <div class="service">
+            <h3>Product 03</h3>
+            <p>Trusted Quality Services</p>
+            <button>Learn More</button>
+        </div>
+
+    </div>
+</section>
+<section id="contact-form">
+    <h2>Get In Touch</h2>
+    <p>We would love to hear from you.</p>
+
+    <form style="max-width:450px;margin:25px auto;">
+
+        <input type="text"
+        placeholder="Your Name"
+        required
+        style="width:100%;padding:14px;margin:10px 0;">
+
+        <input type="email"
+        placeholder="Your Email"
+        required
+        style="width:100%;padding:14px;margin:10px 0;">
+
+        <textarea
+        placeholder="Your Message"
+        required
+        style="width:100%;height:120px;padding:14px;margin:10px 0;">
+        </textarea>
+
+        <button type="submit"
+        style="background:#071e3d;color:white;">
+            Send Message
+        </button>
+
+    </form>
+</section>
+</body>
+  <div id="loader">
+    <h1>GM</h1>
+    <p>GM BUSINESS</p>
+</div>
+
+<header>
+    <h2>GM Business</h2>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<div class="hero" id="home">
+    <h1>Welcome to GM Business</h1>
+    <p>Building a Better Future Through Business.</p>
+    <button onclick="document.getElementById('about').scrollIntoView({behavior:'smooth'})">
+        Explore More
+    </button>
+</div>
+
+<section id="about">
+    <h2>About GM Business</h2>
+    <p>We believe in quality, trust and professional services.</p>
+
+</section>
+<section id="gallery">
+    <h2>Our Business</h2>
+
+    <div style="
+        display:flex;
+        justify-content:center;
+        flex-wrap:wrap;
+        gap:20px;
+        margin-top:30px;">
+
+        <div class="service">
+            <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72"
+            style="width:100%;border-radius:10px;">
+            <h3>Modern Office</h3>
+        </div>
+
+        <div class="service">
+            <img src="https://images.unsplash.com/photo-1497366811353-6870744d04b2"
+            style="width:100%;border-radius:10px;">
+            <h3>Our Workplace</h3>
+        </div>
+
+    </div>
+</section>
+  
+
+<section id="services"><a href="https://wa.me/+923289376388"
+   target="_blank"
+   style="
+   display:inline-block;
+   background:#25D366;
+   color:white;
+   padding:15px 25px;
+   text-decoration:none;
+   border-radius:8px;
+   font-weight:bold;
+   margin-top:20px;">
+   Chat on WhatsApp
+</a>
+    <h2>Our Services</h2>
+    <div class="services">
+        <div class="service">
+            <h3>Business</h3>
+            <p>Professional business solutions.</p>
+        </div>
+
+        <div class="service">
+            <h3>Technology</h3>
+            <p>Modern technology solutions.</p>
+        </div>
+
+        <div class="service">
+            <h3>Support</h3>
+            <p>Reliable customer support.</p>
+        </div>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Us</h2>
+    <p>Email: info@gmbusiness.com</p>
+</section>
+
+<footer>
+    <p>© 2026 GM Business. All Rights Reserved.</p>
+</footer>
+<section id="login" style="background:#eaf2ff;">
+    <h2>Login to GM Business</h2>
+
+    <form style="max-width:350px;margin:auto;">
+        <input type="email"
+        placeholder="Enter your Email"
+        required
+        style="width:100%;padding:12px;margin:10px 0;">
+
+        <input type="password"
+        placeholder="Enter your Password"
+        required
+        style="width:100%;padding:12px;margin:10px 0;">
+
+        <button type="submit"
+        style="background:#071e3d;color:white;">
+            Login
+        </button>
+    </form>
+</section>
+<section id="signup" style="background:#f4f7fc;">
+    <h2>Create Your Account</h2>
+
+    <form style="max-width:350px;margin:auto;">
+
+        <input type="text"
+        placeholder="Full Name"
+        required
+        style="width:100%;padding:12px;margin:10px 0;">
+
+        <input type="email"
+        placeholder="Email Address"
+        required
+        style="width:100%;padding:12px;margin:10px 0;">
+
+        <input type="password"
+        placeholder="Create Password"
+        required
+        style="width:100%;padding:12px;margin:10px 0;">
+
+        <button type="submit"
+        style="background:#071e3d;color:white;">
+            Sign Up
+        </button>
+
+    </form>
+</section
+</body>
+</html>
